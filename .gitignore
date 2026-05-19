@@ -1,0 +1,18 @@
+# PyInstaller / Executable build outputs
+build/
+dist/
+*.spec
+
+# Local configurations
+config.ini
+
+# Python / IDE cache
+__pycache__/
+*.py[cod]
+.idea/
+.vscode/
+*.swp
+
+# OS generated files
+Thumbs.db
+Desktop.ini
